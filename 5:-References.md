@@ -1,4 +1,4 @@
-5: References
+**5: References**
 
 [1] Fair Trade Commission. 2021. Flo Health, Inc. Matter/Case Number: 1923133. Retrieved from https://www.ftc.gov/legal-library/browse/cases-proceedings/192-3133-flo-health-inc
 
