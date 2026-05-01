@@ -3,7 +3,7 @@
 2.	Absolute Data Autonomy: Patient data is an extension of the patient’s body. We operate on a strict opt-in, mathematically verifiable privacy model. MedTracker will never sell, lease, or obfuscate the transfer of personal health information to data brokers, insurers, or pharmaceutical companies without explicit, revocable, and fully informed consent.
 3.	Commitment to Deeper Interdisciplinarity: Recognizing that software engineering alone cannot solve ethical healthcare dilemmas, our product development will always include voices from civil society, bioethics, sociology, and patient advocacy groups. We account for the many forms of labor—including the emotional labor of caregivers—required to maintain AI and health systems.
 4.	Transparent Algorithmic Intervention: Any AI or machine learning model deployed within MedTracker to influence user behavior will be transparent and explainable. Users will have the fundamental right to know when an algorithm is prompting them, why it is prompting them, and they will always have the ability to disable behavioral interventions.
-5.      
+5.	Adherence to Professional Standards: We strictly adhere to the ACM Code of Ethics and Professional Conduct [4]. This means prioritizing the public good, avoiding harm to users, and respecting privacy in every line of code we write and every feature we deploy. We mandate ongoing ethical training for our engineering staff to ensure these principles are operationalized daily.      
 
 **3.B. Board**
 To ensure our ethics policy is enforced at the highest level of governance, we have selected three esteemed professionals for our board:
