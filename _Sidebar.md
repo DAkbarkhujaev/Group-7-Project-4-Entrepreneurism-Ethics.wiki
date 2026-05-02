@@ -22,7 +22,7 @@
 
 **4: YouTube Presentation**
 
-[YouTube link](https://github.com/DAkbarkhujaev/Group-7-Project-4-Entrepreneurism-Ethics/wiki/YouTube-presentation-link)
+* [YouTube link](https://github.com/DAkbarkhujaev/Group-7-Project-4-Entrepreneurism-Ethics/wiki/YouTube-presentation-link)
 
 **5: References**
 
